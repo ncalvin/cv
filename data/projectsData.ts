@@ -12,7 +12,7 @@ export const projectsData: Project[] = [
         description: 'Colaborei com a arquitetura Salesforce no Getnet SEP (Chile) para orquestração de terminais TMS. Desenhei a gestão de configuração e inventário, integrando com Node.js e APIs dos provedores Coasin & Transformapp para provisionamento automático. Resultado: processo padronizado, rastreabilidade total e redução drástica no tempo de onboarding e operação manual.',
         repoUrl: '#',
         liveUrl: 'https://www.santander.com/en/press-room/press-releases/2024/10/getnet-by-santander-launches-getnet-sep-a-solution-for-e-commerce-payments-in-brazil-argentina-mexico-and-chile-through-a-single-integration',
-        imageUrl: '/images/getnet-project.png',
+        imageUrl: `${import.meta.env.BASE_URL}images/getnet-project.png`,
         year: '2025',
     },
     {
@@ -36,7 +36,7 @@ export const projectsData: Project[] = [
         description: 'Plataforma integrada de pipelines e automação para acelerar releases e reduzir lead time. Orquestra builds, deploys e IaC com GitLab CI, Argo CD, Docker, Kubernetes e Terraform. Garante qualidade com testes automatizados, gestão de artefatos via JFrog Artifactory e observabilidade em tempo real (Prometheus, Grafana, ELK), focando em governança e métricas de performance (DORA).',
         repoUrl: '#',
         liveUrl: 'http://devops.telekom.de/de',
-        imageUrl: '/images/magenta-cicd-logo.png',
+        imageUrl: `${import.meta.env.BASE_URL}images/magenta-cicd-logo.png`,
         year: '2020',
     },
 ];

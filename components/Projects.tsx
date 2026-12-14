@@ -15,7 +15,7 @@ const Projects: React.FC = () => {
             description: t('projects.getnet.description'),
             repoUrl: '#',
             liveUrl: 'https://www.santander.com/en/press-room/press-releases/2024/10/getnet-by-santander-launches-getnet-sep-a-solution-for-e-commerce-payments-in-brazil-argentina-mexico-and-chile-through-a-single-integration',
-            imageUrl: '/images/getnet-project.png',
+            imageUrl: `${import.meta.env.BASE_URL}images/getnet-project.png`,
             year: '2025',
         },
         {
@@ -39,7 +39,7 @@ const Projects: React.FC = () => {
             description: t('projects.magenta.description'),
             repoUrl: '#',
             liveUrl: 'http://devops.telekom.de/de',
-            imageUrl: '/images/magenta-cicd-logo.png',
+            imageUrl: `${import.meta.env.BASE_URL}images/magenta-cicd-logo.png`,
             year: '2020',
         },
     ];

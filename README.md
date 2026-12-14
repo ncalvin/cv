@@ -107,7 +107,7 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 
 Se você encontrar algum bug ou tiver dúvidas, entre em contato:
 
-- **Email**: <info@ncalvin.dev>
+- **Email**: <newton.calvin@gmail.com>
 - **LinkedIn**: [Newton Calvin](https://www.linkedin.com/in/newtoncalvin)
 - **Twitter/X**: [@newtoncalvin](https://twitter.com/newtoncalvin)
 

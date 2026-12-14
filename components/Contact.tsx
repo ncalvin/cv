@@ -18,7 +18,7 @@ const Contact: React.FC = () => {
     const data = Object.fromEntries(formData.entries());
 
     try {
-      const response = await fetch('https://formsubmit.co/ajax/info@ncalvin.dev', {
+      const response = await fetch('https://formsubmit.co/ajax/newton.calvin@gmail.com', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -72,7 +72,7 @@ const Contact: React.FC = () => {
               <LinkedinIcon style={{ width: '1.5rem', height: '1.5rem' }} />
             </a>
             <a
-              href="mailto:info@ncalvin.dev"
+              href="mailto:newton.calvin@gmail.com"
               style={{
                 display: 'flex',
                 alignItems: 'center',

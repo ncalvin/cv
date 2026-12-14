@@ -86,7 +86,7 @@ const AppContent: React.FC = () => {
 const App: React.FC = () => {
   return (
     <HelmetProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
         <LanguageProvider>
           <ThemeProvider>
             <GoogleAnalytics />

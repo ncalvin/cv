@@ -21,11 +21,11 @@ const SEO: React.FC<SEOProps> = ({ title, description }) => {
             <meta name="description" content={description || defaultDescription} />
 
             {/* Hreflang Tags */}
-            <link rel="alternate" hreflang="pt" href="https://ncalvin.dev/" />
-            <link rel="alternate" hreflang="en" href="https://ncalvin.dev/en" />
-            <link rel="alternate" hreflang="es" href="https://ncalvin.dev/es" />
-            <link rel="alternate" hreflang="de" href="https://ncalvin.dev/de" />
-            <link rel="alternate" hreflang="x-default" href="https://ncalvin.dev/" />
+            <link rel="alternate" hreflang="pt" href="https://ncalvin.github.io/cv/" />
+            <link rel="alternate" hreflang="en" href="https://ncalvin.github.io/cv/en" />
+            <link rel="alternate" hreflang="es" href="https://ncalvin.github.io/cv/es" />
+            <link rel="alternate" hreflang="de" href="https://ncalvin.github.io/cv/de" />
+            <link rel="alternate" hreflang="x-default" href="https://ncalvin.github.io/cv/" />
         </Helmet>
     );
 };
